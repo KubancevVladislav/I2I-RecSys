@@ -1,0 +1,31 @@
+# Локальные настройки и окружение
+.venv/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+sample.ipynb
+/AGENTS.md
+.env
+.env.*
+
+# В репозиторий входит только расширенный ответ на открытые запросы.
+/data/*
+!/data/outputs/
+/data/outputs/*
+!/data/outputs/public_dataset/
+/data/outputs/public_dataset/*
+!/data/outputs/public_dataset/answer_extra.csv
+
+# Для инференса нужны три модели и описание признаков.
+/models/*
+!/models/current/
+/models/current/*
+!/models/current/v2/
+/models/current/v2/*
+!/models/current/v2/params.json
+!/models/current/v2/retrieval.txt
+!/models/current/v2/ranking.txt
+!/models/current/v2/reranking.txt
+*.part

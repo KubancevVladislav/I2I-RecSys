@@ -1,0 +1,3 @@
+# LightGBM хранит размеры деревьев в байтах. Смена окончаний строк ломает загрузку.
+models/current/v2/* -text
+data/outputs/*/*.csv -text
